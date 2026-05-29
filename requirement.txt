@@ -1,0 +1,182 @@
+Build a modern, professional, conversion-focused single-page portfolio website for a Full Stack Developer and Freelance Software Engineer.
+
+IMPORTANT:
+Do NOT copy designs from Dribbble, Behance, or existing templates.
+Create an original structure based on HR psychology and business owner decision-making.
+
+Target audience:
+1. HR recruiters looking for reliable developers
+2. Startup founders looking for execution speed
+3. Business owners looking for ROI and problem-solving
+
+The website must instantly communicate:
+- Trust
+- Technical capability
+- Business impact
+- Freelance professionalism
+- Speed and reliability
+
+Tech Stack Requirements:
+- Pure PHP single landing page architecture
+- Use PHP arrays for all content/data
+- Render sections dynamically using array_map or foreach mapping
+- No database
+- Clean component-style structure
+- SEO optimized
+- Mobile-first responsive design
+- Modern UI with smooth animations
+- Dark/light premium aesthetic
+- Fast loading
+- Clean semantic HTML
+
+Developer Profile:
+- Full Stack Developer
+- Freelancer
+- Builds business websites, SaaS apps, dashboards, APIs, admin panels
+- Strong backend + frontend capability
+- Business-oriented mindset
+- Focus on solving real-world problems
+
+Psychology & UX Requirements:
+
+HR Mindset Analysis:
+HR recruiters scan websites in under 10 seconds.
+They look for:
+- Clear role identity
+- Years/level of expertise
+- Tech stack visibility
+- Professionalism
+- Clean communication
+- Availability
+- Trustworthy appearance
+
+Business Owner Mindset:
+Business owners care about:
+- Can this person make/save money?
+- Can they deliver fast?
+- Can they communicate clearly?
+- Will they disappear after payment?
+- Can they handle the entire project alone?
+- Do they understand business goals?
+
+The website structure should psychologically answer those concerns automatically.
+
+Required Sections:
+
+1. Hero Section
+- Strong positioning statement
+- Example:
+  "I build scalable web systems that help businesses grow faster."
+- CTA buttons:
+  - Hire Me
+  - View Projects
+- Include trust metrics:
+  - Projects completed
+  - Freelance availability
+  - Response time
+
+2. Business Impact Section
+Focus on outcomes instead of technologies.
+Examples:
+- Increased conversion rates
+- Automated workflows
+- Reduced manual work
+- Improved performance
+
+3. Tech Stack Section
+Render from PHP arrays dynamically.
+Include:
+- PHP
+- Laravel
+- JavaScript
+- React
+- MySQL
+- APIs
+- Tailwind
+- Git
+- Linux
+etc.
+
+4. Featured Projects
+Each project card must include:
+- Problem
+- Solution
+- Technologies
+- Business result
+- Live demo button
+- GitHub button
+
+5. Freelance Services
+Examples:
+- SaaS Development
+- Admin Dashboards
+- API Development
+- Landing Pages
+- Business Automation
+- CRM Systems
+
+6. Why Clients Trust Me
+Focus on:
+- Communication
+- Delivery speed
+- Long-term support
+- Clean scalable code
+- Business understanding
+
+7. Process Section
+Simple 4-step workflow:
+- Discovery
+- Planning
+- Development
+- Launch & Support
+
+8. Testimonials
+Professional realistic testimonials.
+
+9. Contact CTA
+Strong business-focused CTA.
+Example:
+"Need a developer who understands both code and business?"
+Include:
+- Email
+- WhatsApp
+- LinkedIn
+- Freelance availability badge
+
+Technical Instructions:
+- Store all content inside associative arrays
+- Dynamically render cards using array_map
+- Reusable section rendering
+- Avoid repetitive HTML
+- Use clean spacing and typography
+- Add subtle premium animations
+- Sticky navbar
+- Smooth scrolling
+- Glassmorphism or premium minimal design
+- Use modern gradients professionally
+
+Code Quality:
+- Senior-level architecture
+- Maintainable code
+- Proper folder structure
+- Reusable functions/components
+- Security best practices
+- Optimized performance
+
+Design Direction:
+Mix of:
+- Apple-level cleanliness
+- Linear.app professionalism
+- Stripe-style spacing
+- Developer credibility
+- Startup energy
+
+Avoid:
+- Overly flashy animations
+- Generic freelancer clichés
+- Skill bars
+- Cartoonish icons
+- Fake corporate language
+
+The final result should feel like:
+“A developer businesses can trust with serious projects.”
